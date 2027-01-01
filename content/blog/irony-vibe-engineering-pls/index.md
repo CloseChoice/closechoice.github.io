@@ -5,8 +5,6 @@ author: Tobias Pitters
 tags: ["open-source", "genai", "llm", "programming language"]
 ---
 
-### The Irony of Vibe-Engineering Programming Languages
-
 #### The Irony
 
 Over the past months, we have seen [Goose](https://github.com/aardappel/goose), [Rattle](https://github.com/anthropics/rattle) and [Blood](https://github.com/anomalyco/blood) as just some examples of vibe-engineered programming languages.
