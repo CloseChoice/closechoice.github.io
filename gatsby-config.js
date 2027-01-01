@@ -100,6 +100,7 @@ module.exports = {
       options: {
         name: 'blog',
         path: `${__dirname}/content/blog/`,
+        ignore: process.env.NODE_ENV === 'production' ? ['**/shap-in-the-browser/**'] : [],
       },
     },
 
