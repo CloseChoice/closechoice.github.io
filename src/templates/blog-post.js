@@ -10,6 +10,7 @@ import SocialShareSection from '@components/Blog/SocialShareSection';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { BlogDateAndReadTime } from '@components/Blog/BlogCard';
 import { DiscussionEmbed } from 'disqus-react';
+import BrowserShapDemo from '@components/Blog/BrowserShapDemo';
 
 import { siteUrl, disqusShortName } from '../../config/website';
 
@@ -60,6 +61,7 @@ const BlogPost = ({ data, pageContext }) => {
           className="markdown-content"
           dangerouslySetInnerHTML={{ __html: html }}
         />
+        {pageContext.slug === '/blog/shap-in-the-browser-with-web-assembly' && <BrowserShapDemo />}
         <DiscussionEmbed shortname={disqusShortName} config={disqusConfig} />
       </BlogLayout>
     </Layout>
